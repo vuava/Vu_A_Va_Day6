@@ -344,3 +344,9 @@ C:\Users\Admin\source\repos\Vừ_A_Vả_Day6\Vừ_A_Vả_Day6\obj\Debug\net9.0\r
 C:\Users\Admin\source\repos\Vừ_A_Vả_Day6\Vừ_A_Vả_Day6\obj\Debug\net9.0\Vừ_A_Vả_Day6.pdb
 C:\Users\Admin\source\repos\Vừ_A_Vả_Day6\Vừ_A_Vả_Day6\obj\Debug\net9.0\Vừ_A_Vả_Day6.genruntimeconfig.cache
 C:\Users\Admin\source\repos\Vừ_A_Vả_Day6\Vừ_A_Vả_Day6\obj\Debug\net9.0\ref\Vừ_A_Vả_Day6.dll
+C:\Users\Admin\source\repos\Vừ_A_Vả_Day6\Vừ_A_Vả_Day6\obj\Debug\net9.0\Vừ_A_Vả_Day6.sourcelink.json
+C:\Users\Admin\source\repos\Vừ_A_Vả_Day6\Vừ_A_Vả_Day6\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\Admin\source\repos\Vừ_A_Vả_Day6\Vừ_A_Vả_Day6\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\Admin\source\repos\Vừ_A_Vả_Day6\Vừ_A_Vả_Day6\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\Admin\source\repos\Vừ_A_Vả_Day6\Vừ_A_Vả_Day6\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\Admin\source\repos\Vừ_A_Vả_Day6\Vừ_A_Vả_Day6\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll

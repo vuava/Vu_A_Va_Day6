@@ -3,36 +3,92 @@
   "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\controllers\\genrecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\controllers\\genrecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\views\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\views\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\data\\v\u1EEB_a_v\u1EA3_day6context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\data\\v\u1EEB_a_v\u1EA3_day6context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\migrations\\20261214073148_addidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\migrations\\20261214073148_addidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Migrations\\20261214073834_CreateidentityTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:V\u1EEB_A_V\u1EA3_Day6\\Migrations\\20261214073834_CreateidentityTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\views\\genre\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\views\\genre\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\views\\movie\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\views\\movie\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\controllers\\genrecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\controllers\\genrecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\migrations\\20261120033201_addmovietable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\migrations\\20261120033201_addmovietable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|c:\\users\\admin\\source\\repos\\v\u1EEB_a_v\u1EA3_day6\\v\u1EEB_a_v\u1EA3_day6\\migrations\\20261214075127_createidentitytables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78C446A9-471A-4183-BD78-96C9186E8FC3}|V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj|solutionrelative:v\u1EEB_a_v\u1EA3_day6\\migrations\\20261214075127_createidentitytables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,65 +98,241 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 10,
               "Title": "Movie.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Models\\Movie.cs",
               "RelativeDocumentMoniker": "V\u1EEB_A_V\u1EA3_Day6\\Models\\Movie.cs",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Models\\Movie.cs",
               "RelativeToolTip": "V\u1EEB_A_V\u1EA3_Day6\\Models\\Movie.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAgwBUAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-20T02:52:03.015Z",
-              "IsPinned": true,
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "V\u1EEB_A_V\u1EA3_Day6\\Views\\Account\\AccessDenied.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeToolTip": "V\u1EEB_A_V\u1EA3_Day6\\Views\\Account\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T08:48:09.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "V\u1EEB_A_V\u1EA3_Day6\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "V\u1EEB_A_V\u1EA3_Day6\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T08:47:14.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "V\u1EEB_A_V\u1EA3_Day6\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "V\u1EEB_A_V\u1EA3_Day6\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T08:25:35.127Z",
               "EditorCaption": ""
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Views\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "V\u1EEB_A_V\u1EA3_Day6\\Views\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Views\\RegisterViewModel.cs",
+              "RelativeToolTip": "V\u1EEB_A_V\u1EA3_Day6\\Views\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T08:15:09.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "V\u1EEB_A_V\u1EA3_Day6\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "V\u1EEB_A_V\u1EA3_Day6\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAwwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T08:11:36.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Program.cs",
+              "RelativeDocumentMoniker": "V\u1EEB_A_V\u1EA3_Day6\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Program.cs",
+              "RelativeToolTip": "V\u1EEB_A_V\u1EA3_Day6\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAowEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T07:55:37.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20261214075127_CreateIdentityTables.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Migrations\\20261214075127_CreateIdentityTables.cs",
+              "RelativeDocumentMoniker": "V\u1EEB_A_V\u1EA3_Day6\\Migrations\\20261214075127_CreateIdentityTables.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Migrations\\20261214075127_CreateIdentityTables.cs",
+              "RelativeToolTip": "V\u1EEB_A_V\u1EA3_Day6\\Migrations\\20261214075127_CreateIdentityTables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T07:51:27.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "V\u1EEB_A_V\u1EA3_Day6Context.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Data\\V\u1EEB_A_V\u1EA3_Day6Context.cs",
+              "RelativeDocumentMoniker": "V\u1EEB_A_V\u1EA3_Day6\\Data\\V\u1EEB_A_V\u1EA3_Day6Context.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Data\\V\u1EEB_A_V\u1EA3_Day6Context.cs",
+              "RelativeToolTip": "V\u1EEB_A_V\u1EA3_Day6\\Data\\V\u1EEB_A_V\u1EA3_Day6Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T03:19:29.023Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
+              "Title": "20261214073148_AddIdentity.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Migrations\\20261214073148_AddIdentity.cs",
+              "RelativeDocumentMoniker": "V\u1EEB_A_V\u1EA3_Day6\\Migrations\\20261214073148_AddIdentity.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Migrations\\20261214073148_AddIdentity.cs",
+              "RelativeToolTip": "V\u1EEB_A_V\u1EA3_Day6\\Migrations\\20261214073148_AddIdentity.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T07:31:49.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20261214073834_CreateidentityTables.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Migrations\\20261214073834_CreateidentityTables.cs",
+              "RelativeDocumentMoniker": "V\u1EEB_A_V\u1EA3_Day6\\Migrations\\20261214073834_CreateidentityTables.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Migrations\\20261214073834_CreateidentityTables.cs",
+              "RelativeToolTip": "V\u1EEB_A_V\u1EA3_Day6\\Migrations\\20261214073834_CreateidentityTables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T07:38:34.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "V\u1EEB_A_V\u1EA3_Day6.csproj",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj",
+              "RelativeDocumentMoniker": "V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj",
+              "RelativeToolTip": "V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-14T07:12:34.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Views\\Genre\\Create.cshtml",
+              "RelativeDocumentMoniker": "V\u1EEB_A_V\u1EA3_Day6\\Views\\Genre\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Views\\Genre\\Create.cshtml",
+              "RelativeToolTip": "V\u1EEB_A_V\u1EA3_Day6\\Views\\Genre\\Create.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-03T15:53:57.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Views\\Movie\\Create.cshtml",
+              "RelativeDocumentMoniker": "V\u1EEB_A_V\u1EA3_Day6\\Views\\Movie\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Views\\Movie\\Create.cshtml",
+              "RelativeToolTip": "V\u1EEB_A_V\u1EA3_Day6\\Views\\Movie\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-03T15:52:54.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "V\u1EEB_A_V\u1EA3_Day6\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "V\u1EEB_A_V\u1EA3_Day6\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T15:54:33.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Views\\Product\\Delete.cshtml",
+              "RelativeDocumentMoniker": "V\u1EEB_A_V\u1EA3_Day6\\Views\\Product\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Views\\Product\\Delete.cshtml",
+              "RelativeToolTip": "V\u1EEB_A_V\u1EA3_Day6\\Views\\Product\\Delete.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-03T15:52:46.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
               "Title": "20261120033201_AddMovieTable.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Migrations\\20261120033201_AddMovieTable.cs",
               "RelativeDocumentMoniker": "V\u1EEB_A_V\u1EA3_Day6\\Migrations\\20261120033201_AddMovieTable.cs",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Migrations\\20261120033201_AddMovieTable.cs",
               "RelativeToolTip": "V\u1EEB_A_V\u1EA3_Day6\\Migrations\\20261120033201_AddMovieTable.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-20T03:32:02.112Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 15,
               "Title": "MovieController.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Controllers\\MovieController.cs",
               "RelativeDocumentMoniker": "V\u1EEB_A_V\u1EA3_Day6\\Controllers\\MovieController.cs",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Controllers\\MovieController.cs",
               "RelativeToolTip": "V\u1EEB_A_V\u1EA3_Day6\\Controllers\\MovieController.cs",
-              "ViewState": "AgIAAKAAAAAAAAAAAAAAAKQAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwKQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-20T03:28:48.334Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 18,
               "Title": "GenreController.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Controllers\\GenreController.cs",
               "RelativeDocumentMoniker": "V\u1EEB_A_V\u1EA3_Day6\\Controllers\\GenreController.cs",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Controllers\\GenreController.cs",
               "RelativeToolTip": "V\u1EEB_A_V\u1EA3_Day6\\Controllers\\GenreController.cs",
-              "ViewState": "AgIAAI4AAAAAAAAAAAAwwJ0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAowJ0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-20T03:08:49.317Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 17,
               "Title": "Genre.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Models\\Genre.cs",
               "RelativeDocumentMoniker": "V\u1EEB_A_V\u1EA3_Day6\\Models\\Genre.cs",
@@ -112,31 +344,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 16,
               "Title": "Product.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Models\\Product.cs",
               "RelativeDocumentMoniker": "V\u1EEB_A_V\u1EA3_Day6\\Models\\Product.cs",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Models\\Product.cs",
               "RelativeToolTip": "V\u1EEB_A_V\u1EA3_Day6\\Models\\Product.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAkAAAAtAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-20T01:24:17.83Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "V\u1EEB_A_V\u1EA3_Day6Context.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Data\\V\u1EEB_A_V\u1EA3_Day6Context.cs",
-              "RelativeDocumentMoniker": "V\u1EEB_A_V\u1EA3_Day6\\Data\\V\u1EEB_A_V\u1EA3_Day6Context.cs",
-              "ToolTip": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Data\\V\u1EEB_A_V\u1EA3_Day6Context.cs",
-              "RelativeToolTip": "V\u1EEB_A_V\u1EA3_Day6\\Data\\V\u1EEB_A_V\u1EA3_Day6Context.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-20T03:19:29.023Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 20,
               "Title": "ProductController.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\V\u1EEB_A_V\u1EA3_Day6\\V\u1EEB_A_V\u1EA3_Day6\\Controllers\\ProductController.cs",
               "RelativeDocumentMoniker": "V\u1EEB_A_V\u1EA3_Day6\\Controllers\\ProductController.cs",
